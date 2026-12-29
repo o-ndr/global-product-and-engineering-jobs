@@ -1,0 +1,40 @@
+stripe okta openai reflectionai anthropic airbnb figma notion databricks scaleai cohere elevenlabs deepl
+discord dropbox duolingo pinterest reddit robinhood coinbase gitlab cloudflare datadog mongodb elastic
+twilio asana airtable intercom zapier ramp brex mercury plaid gusto rippling deel remote remotecom
+lyft instacart doordash doordashusa grammarly superhuman vercel linear perplexity perplexityai cursor anysphere
+xai mistral mistralai huggingface stability stabilityai runwayml runway character characterai sierra decagon
+harvey glean writer jasper synthesia heygen descript suno pika lumaai luma cresta observeai assemblyai
+deepgram speechmatics speechify cartesia hume humeai gladia rime sanas invisible invisibletech turing
+surgeai surge mercor labelbox snorkelai toloka appen welocalize lionbridge transperfect rws smartling
+smartcat phrase lokalise crowdin transifex lilt unbabel translated intento xtm localize weglot
+contentful sanity storyblok webflow squarespace wix automattic canva miro monday atlassian typeform
+hubspot clio shopify klaviyo braze iterable amplitude mixpanel segment sentry launchdarkly postman
+github docker hashicorp confluent snowflake fivetran dbtlabs dbtlabsinc airbyte hightouch
+affirm klarna adyen wise monzo revolut n26 sumup payoneer checkout checkoutcom marqeta chime sofi upstart
+toast square block flexport faire etsy wayfair chewy poshmark depop vinted stockx goat whatnot
+airwallex nubank rappi mercadolibre bolt grab gojek careem deliveroo getyourguide booking tripadvisor expedia
+hopper turo vrbo omio skyscanner trivago flixbus blablacar uber waymo zoox nuro cruise aurora
+spotify soundcloud deezer netflix hulu roku twitch vimeo patreon substack medium kickstarter
+riotgames epicgames roblox unity unity3d supercell king zynga scopely niantic playstation bungie activision
+ubisoft cdprojektred larian wargaming kabam jamcity dreamgames rovio miniclip sega keywordsstudios
+peloton strava calm headspace fitbit oura whoop hims himshers ro zocdoc oscar cerebral ginger talkspace
+coursera udemy udacity khanacademy quizlet babbel preply italki busuu memrise brainly skillshare masterclass
+outschool instructure duolingoenglishtest speak speakeasy
+zendesk freshworks front gong outreach salesloft apollo apolloio clay zoominfo talkdesk five9 genesys aircall
+dialpad zoom ringcentral slack box dropboxsign docusign ironclad pandadoc
+okx binance kraken krakenfx gemini ripple circle consensys chainalysis ledger blockchain phantom opensea bitgo
+palantir anduril spacex relativity planet planetlabs samsara verkada axon nvidia cerebras cerebrassystems sambanova
+groq togetherai fireworks fireworksai baseten modal replicate lambda coreweave weightsandbiases arize langchain
+llamaindex pinecone weaviate qdrant cognition replit lovable supabase retool bubble framer raycast
+1password dashlane bitwarden nordsecurity expressvpn proton mullvad brave mozilla duckduckgo wikimedia
+signal telegram viber bumble tinder matchgroup hinge grindr feeld badoo
+tiktok bytedance snap nextdoor yelp opentable eventbrite ticketmaster seatgeek stubhub viagogo
+vestiaire farfetch ssense zalando aboutyou asos hellofresh glovo picnic gorillas getir justeat wolt
+workday bamboohr personio hibob lattice cultureamp greenhouse lever ashby workable remofirst oysterhr velocityglobal papaya
+xero quickbooks freshbooks sage pleo spendesk qonto payhawk moss
+carta angellist wealthsimple questrade koho ada adaptavist cohereai benchsci tophat thinkific jobber
+wattpad kobo faire hootsuite later buffer sproutsocial
+thumbtack taskrabbit angi upwork fiverr toptal
+celonis contentsquare algolia mirakl doctolib backmarket alan aircall payfit dataiku
+trustpilot pandora unily templafy pleo zendesk sinch voi klarna truecaller epidemicsound
+squarespace magicleap niantic unity procore autodesk onshape benchling veeva
