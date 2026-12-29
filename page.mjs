@@ -24,6 +24,7 @@ const html = `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Global Product and Engineering Jobs</title>
 <meta name="description" content="Senior jobs in global product management, internationalization engineering and multilingual AI.">
+<link rel="canonical" href="https://jobs.languagesandstories.com/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500&family=Literata:opsz,wght@7..72,300..700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fcf8ee,#131b2c);--tint:light-dark(#e6edf6,#1a2439);--ink:light-dark(#1b2740,#eef2f9);--soft:light-dark(#414b62,#c6cfe0);--line:light-dark(#ddd6c3,#34415c);--edge:light-dark(#7b849a,#8391ad);--blue:light-dark(#365a96,#a9c1ec);--on-blue:light-dark(#fff,#131b2c);--serif:Literata,Georgia,serif;--sans:Commissioner,"Segoe UI",system-ui,sans-serif}

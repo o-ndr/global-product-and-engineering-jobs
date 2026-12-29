@@ -7,7 +7,7 @@ const here = new URL('./', import.meta.url)
 const read = async (f, fallback) => { try { return JSON.parse(await readFile(new URL(f, here), 'utf8')) } catch (e) { if (fallback !== undefined && e.code === 'ENOENT') return fallback; throw e } }
 const companies = await read('companies.json')
 // The jobs that are on the live board now. They are used only for companies that do not answer today.
-const site = 'https://o-ndr.github.io/global-product-and-engineering-jobs/'
+const site = 'https://jobs.languagesandstories.com/'
 const old = await fetch(site + 'jobs.json').then(r => r.ok ? r.json() : { jobs: [] }).catch(() => ({ jobs: [] }))
 
 const decode = s => String(s || '').replace(/&(?:amp|lt|gt|quot|nbsp|#39);/g, e => ({ '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&nbsp;': ' ', '&#39;': "'" })[e])
