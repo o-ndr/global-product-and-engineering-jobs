@@ -1,6 +1,6 @@
 # Global Product and Engineering Jobs
 
-[Global Product and Engineering Jobs](https://o-ndr.github.io/global-product-and-engineering-jobs/) is a small job board for experienced professionals in global product management, internationalization engineering and multilingual AI.
+[Global Product and Engineering Jobs](https://jobs.languagesandstories.com/) is a small job board for experienced professionals in global product management, internationalization engineering and multilingual AI.
 
 I am [Oleksandr Pysaryuk](https://languagesandstories.com/about.html). I built the board with Claude Code.
 
