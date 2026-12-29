@@ -52,7 +52,7 @@ footer{border-top:1px solid var(--line)}footer p:first-child{margin-top:0}
 </head>
 <body>
 <header><h1>Global Product and Engineering Jobs</h1>
-<p>These are open jobs for experienced people who build products for a global audience.</p></header>
+<p>These are open jobs for experienced professionals who build products for a global audience.</p></header>
 <main>
 <form id="filter" role="search"><input id="q" type="search" aria-label="Search by title, company or place" placeholder="Title, company or place">
 ${groups.map(([g, t]) => `<button type="button" aria-pressed="false" data-type="${g}">${t}</button>`).join('')}</form>
